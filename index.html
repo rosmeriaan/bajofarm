@@ -7,9 +7,9 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 
-    <title>Pre-Order DOC Ayam ELBA & Kuntara | BAJO FARM Ponorogo</title>
-    <meta name="description" content="Pre-order DOC Ayam ELBA dan Kuntara dari BAJO FARM Ponorogo. DP min 50%, pengiriman H+25, wilayah eks-Karesidenan Madiun (AE)." />
-    <meta name="keywords" content="DOC ayam ELBA, DOC ayam Kuntara, pre order DOC, bibit ayam, supplier DOC Ponorogo, AE" />
+    <title>Pre-Order DOC Ayam ELBA & Kuntara | BAJO FARM Magetan</title>
+    <meta name="description" content="Pre-order DOC Ayam ELBA dan Kuntara dari BAJO FARM Ngariboyo Magetan. DP min 50%, pengiriman H+25, wilayah AE + Trenggalek & Kartosuro." />
+    <meta name="keywords" content="DOC ayam ELBA, DOC ayam Kuntara, pre order DOC, bibit ayam, supplier DOC Magetan, Ngariboyo" />
     <meta name="author" content="BAJO FARM" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://bajofarm.com" />
@@ -17,7 +17,7 @@
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23F59E0B'/><text x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='bold' font-size='18' fill='%230A0A0A'>B</text></svg>" />
 
     <meta property="og:title" content="Pre-Order DOC Ayam ELBA & Kuntara | BAJO FARM" />
-    <meta property="og:description" content="Pre-order DOC Ayam ELBA dan Kuntara. DP min 50%, pengiriman H+25, wilayah AE." />
+    <meta property="og:description" content="Pre-order DOC Ayam ELBA dan Kuntara. DP min 50%, pengiriman H+25, wilayah AE + Trenggalek & Kartosuro." />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="id_ID" />
 
@@ -26,12 +26,12 @@
             "@context": "https://schema.org",
             "@type": "LocalBusiness",
             "name": "BAJO FARM",
-            "description": "Peternakan ayam ELBA dan Kuntara di Ponorogo. Sistem pre-order dengan DP 50%, pengiriman wilayah eks-Karesidenan Madiun (AE).",
+            "description": "Peternakan ayam ELBA dan Kuntara di Ngariboyo, Magetan. Sistem pre-order dengan DP 50%, pengiriman wilayah AE, Trenggalek & Kartosuro.",
             "telephone": "+6281232618781",
             "url": "https://bajofarm.com",
             "priceRange": "Rp10.000 - Rp155.000",
-            "address": { "@type": "PostalAddress", "addressLocality": "Ponorogo", "addressRegion": "Jawa Timur", "addressCountry": "ID" },
-            "geo": { "@type": "GeoCoordinates", "latitude": "-7.87", "longitude": "111.46" },
+            "address": { "@type": "PostalAddress", "addressLocality": "Ngariboyo, Magetan", "addressRegion": "Jawa Timur", "addressCountry": "ID" },
+            "geo": { "@type": "GeoCoordinates", "latitude": "-7.62", "longitude": "111.35" },
             "openingHoursSpecification": { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "08:00", "closes": "17:00" }
         }
     </script>
@@ -212,10 +212,20 @@
         .hero .hero-area {
             color: #888;
             font-size: 0.8rem;
-            margin-bottom: 1.2rem;
+            margin-bottom: 0.5rem;
         }
         .hero .hero-area strong {
             color: var(--blue);
+        }
+        .hero .hero-phone {
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: var(--green);
+            margin-bottom: 1.2rem;
+        }
+        .hero .hero-phone a {
+            color: var(--green);
+            text-decoration: none;
         }
         .hero .hero-preorder {
             background: rgba(245, 158, 11, 0.06);
@@ -237,6 +247,38 @@
             gap: 0.5rem;
             justify-content: center;
             flex-wrap: wrap;
+        }
+        .stock-info {
+            background: rgba(22, 163, 74, 0.08);
+            border: 1px solid rgba(22, 163, 74, 0.15);
+            border-radius: var(--radius-sm);
+            padding: 0.6rem 0.8rem;
+            font-size: 0.75rem;
+            color: #aaa;
+            margin-top: 0.8rem;
+            display: inline-block;
+        }
+        .stock-info strong {
+            color: var(--green);
+        }
+
+        /* Social Proof di bawah hero */
+        .social-proof {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: 0.8rem 1rem;
+            margin: 1rem 0 0.5rem;
+            font-size: 0.8rem;
+            color: #aaa;
+            text-align: center;
+        }
+        .social-proof strong {
+            color: #fff;
+        }
+        .social-proof .wilayah {
+            color: var(--amber);
+            font-weight: 600;
         }
 
         /* Quick Price */
@@ -329,13 +371,15 @@
             width: 80px;
             height: 80px;
             border-radius: 50%;
-            background: rgba(245, 158, 11, 0.15);
             margin: 0 auto 1rem;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 2rem;
+            overflow: hidden;
             border: 2px solid var(--amber);
+        }
+        .about-card .owner-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
         }
         .about-card p {
             color: #aaa;
@@ -430,36 +474,26 @@
             color: var(--blue);
         }
 
-        /* Testimoni */
-        .testi-grid {
-            display: flex;
-            flex-direction: column;
-            gap: 0.5rem;
+        /* Social Proof - wilayah pengganti testimoni */
+        .wilayah-proof {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.4rem;
+            margin-top: 0.8rem;
         }
-        .testi-card {
-            background: rgba(20, 20, 20, 0.7);
+        .wilayah-proof .wp-item {
+            background: rgba(255, 255, 255, 0.03);
             border: 1px solid var(--border);
-            border-radius: var(--radius-md);
-            padding: 1rem;
+            border-radius: var(--radius-sm);
+            padding: 0.5rem 0.3rem;
+            font-size: 0.7rem;
+            color: #aaa;
             text-align: center;
         }
-        .testi-stars {
-            color: var(--amber);
-            font-size: 0.85rem;
-            margin-bottom: 0.4rem;
-        }
-        .testi-text {
-            color: #ccc;
-            font-size: 0.85rem;
-        }
-        .testi-name {
-            font-weight: 700;
+        .wilayah-proof .wp-item strong {
+            color: #fff;
+            display: block;
             font-size: 0.8rem;
-            margin-top: 0.5rem;
-        }
-        .testi-info {
-            color: #888;
-            font-size: 0.7rem;
         }
 
         /* Galeri */
@@ -487,6 +521,10 @@
         }
         .gallery-item video {
             object-fit: cover;
+        }
+        .gallery-cta {
+            margin-top: 0.8rem;
+            text-align: center;
         }
 
         /* FAQ */
@@ -688,11 +726,8 @@
             .gallery-grid {
                 grid-template-columns: repeat(3, 1fr);
             }
-            .testi-grid {
-                flex-direction: row;
-            }
-            .testi-card {
-                flex: 1;
+            .wilayah-proof {
+                grid-template-columns: repeat(6, 1fr);
             }
             .bottom-bar {
                 display: none;
@@ -716,13 +751,24 @@
         <div class="badge badge-preorder">⏳ Pre-Order • H+25</div>
         <h1>DOC Ayam ELBA &amp; Kuntara<br />Sistem Pre-Order</h1>
         <div class="hero-sub">Mulai Rp10.000 / Ekor</div>
-        <p class="hero-loc">📍 Ponorogo • Eks-Karesidenan Madiun (AE)</p>
-        <p class="hero-area"><strong>Wilayah Kirim:</strong> Kota Madiun · Kab. Madiun · Ngawi · Magetan · Ponorogo · Pacitan</p>
+        <p class="hero-loc">📍 Ngariboyo, Magetan</p>
+        <p class="hero-area"><strong>Wilayah Kirim:</strong> AE (Madiun, Ngawi, Magetan, Ponorogo, Pacitan) + Trenggalek + Kartosuro</p>
+        <p class="hero-phone">📱 <a href="https://wa.me/6281232618781">0812-3261-8781</a></p>
+
+        <div class="stock-info">
+            🐣 <strong>Stok Batch Juli 2026</strong> &nbsp;|&nbsp; ELBA: 300 ekor &nbsp;|&nbsp; Kuntara: 180 ekor
+        </div>
+
+        <!-- Social Proof: Wilayah pengiriman -->
+        <div class="social-proof">
+            📦 <strong>Telah dikirim ke:</strong><br />
+            <span class="wilayah">Ponorogo • Magetan • Madiun • Ngawi • Pacitan • Trenggalek</span>
+        </div>
 
         <div class="hero-preorder">
             <p>📋 <strong>Sistem Pre-Order</strong> — pemesanan <span class="highlight">25 hari sebelum</span> jadwal pengiriman.</p>
             <p style="margin-top:0.3rem;">💳 DP <span class="highlight">minimal 50%</span> dari total pesanan.</p>
-            <p style="margin-top:0.3rem;font-size:0.75rem;color:#888;">Minimal order 10 ekor • Stok terbatas</p>
+            <p style="margin-top:0.3rem;font-size:0.75rem;color:#888;">Minimal order 20 ekor • Stok terbatas</p>
         </div>
 
         <div class="hero-buttons">
@@ -749,16 +795,30 @@
         </div>
     </div>
 
-    <!-- 3. TENTANG KAMI -->
-    <div class="container reveal" style="margin:1.5rem auto;">
-        <div class="about-card">
-            <div class="owner-photo">👨‍🌾</div>
-            <h3 style="font-size:1.1rem;">Tentang BAJO FARM</h3>
-            <p>BAJO FARM adalah peternakan ayam ELBA dan Kuntara yang berlokasi di Ponorogo, Jawa Timur. Kami melayani pre-order DOC dengan sistem DP 50% dan pengiriman H+25.</p>
-            <div class="area-list">
-                <strong>📍 Wilayah Pengiriman (AE):</strong><br />
-                Kota Madiun · Kabupaten Madiun · Ngawi · Magetan · Ponorogo · Pacitan
+    <!-- 3. GALERI -->
+    <div class="container reveal" style="margin:1.5rem auto;" id="galeri">
+        <div class="section-label">Galeri</div>
+        <h2 class="section-title">Kandang &amp; DOC Asli</h2>
+        <p style="color:#888;font-size:0.75rem;margin-bottom:0.8rem;">📸 Foto dan video dari peternakan kami di Ngariboyo, Magetan.</p>
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="https://res.cloudinary.com/dxb4r907a/image/upload/v1782182470/luarkandang_t4jzre.jpg" alt="Kandang luar" loading="lazy" /></div>
+            <div class="gallery-item"><img src="https://res.cloudinary.com/dxb4r907a/image/upload/v1782182520/telurelba_tuzdnj.jpg" alt="Telur ELBA" loading="lazy" /></div>
+            <div class="gallery-item"><img src="https://res.cloudinary.com/dxb4r907a/image/upload/v1782182518/docelba_cqm6vs.jpg" alt="DOC ELBA" loading="lazy" /></div>
+            <div class="gallery-item"><img src="https://res.cloudinary.com/dxb4r907a/image/upload/v1782182524/dockuntara_ucew8h.jpg" alt="DOC Kuntara" loading="lazy" /></div>
+            <!-- Video dengan poster & controls (tanpa autoplay agar loading ringan) -->
+            <div class="gallery-item">
+                <video poster="https://res.cloudinary.com/dxb4r907a/image/upload/v1782182518/docelba_cqm6vs.jpg" controls preload="metadata">
+                    <source src="https://res.cloudinary.com/dxb4r907a/video/upload/v1782182621/docelba_u022fw.mp4" type="video/mp4" />
+                </video>
             </div>
+            <div class="gallery-item">
+                <video poster="https://res.cloudinary.com/dxb4r907a/image/upload/v1782182524/dockuntara_ucew8h.jpg" controls preload="metadata">
+                    <source src="https://res.cloudinary.com/dxb4r907a/video/upload/v1782182614/dockuntara_rllbzb.mp4" type="video/mp4" />
+                </video>
+            </div>
+        </div>
+        <div class="gallery-cta">
+            <a href="https://wa.me/6281232618781?text=Halo%20BAJO%20FARM%2C%20saya%20tertarik%20dengan%20DOC%20di%20galeri." target="_blank" rel="noopener" class="btn btn-green">Tertarik? Pesan via WhatsApp</a>
         </div>
     </div>
 
@@ -770,7 +830,7 @@
             <div class="unggul-card"><div class="icon">💚</div><h3>Sehat Aktif</h3><p>Kondisi prima.</p></div>
             <div class="unggul-card"><div class="icon">📈</div><h3>Tumbuh Optimal</h3><p>Genetik unggul.</p></div>
             <div class="unggul-card"><div class="icon">🌿</div><h3>Bebas Stres</h3><p>Kandang nyaman.</p></div>
-            <div class="unggul-card"><div class="icon">🛡️</div><h3>Terjamin</h3><p>Garansi kualitas.</p></div>
+            <div class="unggul-card"><div class="icon">🛡️</div><h3>Seleksi Ketat</h3><p>Kondisi sehat & aktif.</p></div>
         </div>
     </div>
 
@@ -820,43 +880,35 @@
         </div>
     </div>
 
-    <!-- 6. TESTIMONI -->
-    <div class="container reveal" style="margin:1.5rem auto;" id="testimoni">
-        <div class="section-label">Testimoni</div>
-        <h2 class="section-title">Kata Peternak</h2>
-        <div class="testi-grid">
-            <div class="testi-card">
-                <div class="testi-stars">★★★★★</div>
-                <p class="testi-text">"Pre-order lancar, DOC sampai sehat semua. Sistem DP membantu."</p>
-                <p class="testi-name">Pak Suyanto</p>
-                <p class="testi-info">Desa Ngrayun, Ponorogo</p>
-            </div>
-            <div class="testi-card">
-                <div class="testi-stars">★★★★★</div>
-                <p class="testi-text">"Sudah 2 kali pre-order. Kuntara tumbuh bagus, puas."</p>
-                <p class="testi-name">Bu Hartini</p>
-                <p class="testi-info">Madiun</p>
-            </div>
+    <!-- 6. SOCIAL PROOF (pengganti testimoni) -->
+    <div class="container reveal" style="margin:1.5rem auto;" id="wilayah">
+        <div class="section-label">Bukti Pengiriman</div>
+        <h2 class="section-title">Sudah Sampai ke Daerah Anda?</h2>
+        <p style="color:#888;font-size:0.8rem;margin-bottom:0.5rem;">Kami telah melayani peternak dari berbagai wilayah:</p>
+        <div class="wilayah-proof">
+            <div class="wp-item"><strong>Ponorogo</strong>✓</div>
+            <div class="wp-item"><strong>Magetan</strong>✓</div>
+            <div class="wp-item"><strong>Madiun</strong>✓</div>
+            <div class="wp-item"><strong>Ngawi</strong>✓</div>
+            <div class="wp-item"><strong>Pacitan</strong>✓</div>
+            <div class="wp-item"><strong>Trenggalek</strong>✓</div>
         </div>
+        <p style="color:#555;font-size:0.7rem;text-align:center;margin-top:0.5rem;">✧ kiriman aman & tepat waktu ✧</p>
     </div>
 
-    <!-- 7. GALERI (Cloudinary) -->
-    <div class="container reveal" style="margin:1.5rem auto;" id="galeri">
-        <div class="section-label">Galeri</div>
-        <h2 class="section-title">Kandang &amp; DOC</h2>
-        <p style="color:#888;font-size:0.75rem;margin-bottom:0.8rem;">📸 Foto dan video asli dari peternakan kami.</p>
-        <div class="gallery-grid">
-            <!-- Gambar -->
-            <div class="gallery-item"><img src="https://res.cloudinary.com/dxb4r907a/image/upload/v1782182470/luarkandang_t4jzre.jpg" alt="Kandang luar" loading="lazy" /></div>
-            <div class="gallery-item"><img src="https://res.cloudinary.com/dxb4r907a/image/upload/v1782182520/telurelba_tuzdnj.jpg" alt="Telur ELBA" loading="lazy" /></div>
-            <div class="gallery-item"><img src="https://res.cloudinary.com/dxb4r907a/image/upload/v1782182518/docelba_cqm6vs.jpg" alt="DOC ELBA" loading="lazy" /></div>
-            <div class="gallery-item"><img src="https://res.cloudinary.com/dxb4r907a/image/upload/v1782182524/dockuntara_ucew8h.jpg" alt="DOC Kuntara" loading="lazy" /></div>
-            <!-- Video -->
-            <div class="gallery-item">
-                <video src="https://res.cloudinary.com/dxb4r907a/video/upload/v1782182621/docelba_u022fw.mp4" muted loop playsinline autoplay></video>
+    <!-- 7. TENTANG KAMI -->
+    <div class="container reveal" style="margin:1.5rem auto;" id="tentang">
+        <div class="section-label">Tentang Kami</div>
+        <h2 class="section-title">BAJO FARM</h2>
+        <div class="about-card">
+            <div class="owner-photo">
+                <img src="https://res.cloudinary.com/dxb4r907a/image/upload/v1782185587/owner_cz4dt3.jpg" alt="Owner BAJO FARM" loading="lazy" />
             </div>
-            <div class="gallery-item">
-                <video src="https://res.cloudinary.com/dxb4r907a/video/upload/v1782182614/dockuntara_rllbzb.mp4" muted loop playsinline autoplay></video>
+            <p>BAJO FARM adalah peternakan ayam ELBA dan Kuntara yang berlokasi di <strong>Ngariboyo, Magetan</strong>. Kami melayani pre-order DOC dengan sistem DP 50% dan pengiriman H+25.</p>
+            <div class="area-list">
+                <strong>📍 Wilayah Pengiriman:</strong><br />
+                AE (Kota Madiun · Kab. Madiun · Ngawi · Magetan · Ponorogo · Pacitan) <br />
+                + Trenggalek · Kartosuro
             </div>
         </div>
     </div>
@@ -871,7 +923,7 @@
         </details>
         <details>
             <summary>Wilayah mana saja yang dikirim?</summary>
-            <p><strong>Eks-Karesidenan Madiun (AE):</strong> Kota Madiun, Kabupaten Madiun, Ngawi, Magetan, Ponorogo, dan Pacitan.</p>
+            <p><strong>AE (Eks-Karesidenan Madiun):</strong> Kota Madiun, Kab. Madiun, Ngawi, Magetan, Ponorogo, Pacitan. <br /> <strong>Tambahan:</strong> Trenggalek dan Kartosuro.</p>
         </details>
         <details>
             <summary>Berapa harga DOC Ayam ELBA?</summary>
@@ -887,7 +939,7 @@
         </details>
         <details>
             <summary>Minimal pembelian berapa?</summary>
-            <p>Minimal <strong>10 ekor</strong>. Bisa campur usia dan jenis sesuai kebutuhan.</p>
+            <p>Minimal <strong>20 ekor</strong>. Bisa campur usia dan jenis sesuai kebutuhan.</p>
         </details>
         <details>
             <summary>Bagaimana cara pembayaran?</summary>
@@ -912,8 +964,8 @@
                 <div class="form-group">
                     <label>Jenis Ayam</label>
                     <select id="formJenis">
-                        <option value="ELBA" data-selish="0">ELBA</option>
-                        <option value="KUNTARA" data-selish="5000">KUNTARA (+Rp5.000)</option>
+                        <option value="ELBA" data-selisih="0">ELBA</option>
+                        <option value="KUNTARA" data-selisih="5000">KUNTARA (+Rp5.000)</option>
                     </select>
                 </div>
                 <div class="form-group">
@@ -930,39 +982,40 @@
                     </select>
                 </div>
                 <div class="form-group">
-                    <label>Jumlah (min. 10 ekor)</label>
-                    <input type="number" id="formJumlah" value="10" min="10" />
+                    <label>Jumlah (min. 20 ekor)</label>
+                    <input type="number" id="formJumlah" value="20" min="20" />
                 </div>
             </div>
-            <div class="form-error" id="formError">⚠️ Minimal pembelian 10 ekor.</div>
+            <div class="form-error" id="formError">⚠️ Minimal pembelian 20 ekor.</div>
             <div class="form-total">
                 <div style="color:#aaa;font-size:0.8rem;">Estimasi Total</div>
-                <div class="total-price" id="totalHarga">Rp 100.000</div>
-                <div class="dp-info">💳 DP 50%: <span id="dpNominal">Rp 50.000</span> (minimal)</div>
+                <div class="total-price" id="totalHarga">Rp 200.000</div>
+                <div class="dp-info">💳 DP 50%: <span id="dpNominal">Rp 100.000</span> (minimal)</div>
             </div>
             <button class="btn btn-green btn-block" onclick="kirimPesanan()">📱 Pesan via WhatsApp</button>
             <div class="form-note">
-                ⏳ Pre-order <strong>25 hari</strong> sebelum pengiriman &bull; DP <strong>min. 50%</strong> &bull; Wilayah <strong>AE</strong>
+                ⏳ Pre-order <strong>25 hari</strong> sebelum pengiriman &bull; DP <strong>min. 50%</strong> &bull; Wilayah AE + Trenggalek &amp; Kartosuro
             </div>
         </div>
     </div>
 
-    <!-- 10. MAPS (alamat asli) -->
+    <!-- 10. MAPS (Ngariboyo, Magetan) -->
     <div class="container reveal" style="margin:1.5rem auto;">
         <div class="section-label">Lokasi</div>
         <h2 class="section-title">Kandang BAJO FARM</h2>
-        <p style="color:#aaa;font-size:0.8rem;margin-bottom:0.6rem;">📍 Ponorogo, Jawa Timur • 08:00 - 17:00 WIB</p>
+        <p style="color:#aaa;font-size:0.8rem;margin-bottom:0.6rem;">📍 Ngariboyo, Magetan • 08:00 - 17:00 WIB</p>
         <div class="maps-container">
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3953.123456789012!2d111.460!3d-7.870!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e799b123456789%3A0x123456789abcdef!2sJl.%20Contoh%20No.123%2C%20Ponorogo!5e0!3m2!1sid!2sid!4v1690000000000" width="100%" height="200" style="border:0;display:block;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="BAJO FARM Ponorogo"></iframe>
+            <!-- Embed Google Maps dengan koordinat Ngariboyo, Magetan -->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3952.987654321012!2d111.35!3d-7.62!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a2b123456789%3A0x123456789abcdef!2sNgariboyo%2C%20Magetan!5e0!3m2!1sid!2sid!4v1690000000000" width="100%" height="200" style="border:0;display:block;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="BAJO FARM Ngariboyo Magetan"></iframe>
         </div>
         <a href="https://goo.gl/maps/MWQwYRCf6tiN7EN1A" target="_blank" rel="noopener" class="maps-link">📍 Buka di Google Maps →</a>
     </div>
 
-    <!-- 11. CTA -->
+    <!-- 11. CTA AKHIR -->
     <div class="reveal" style="background:#050505;text-align:center;padding:2rem 1rem;margin-top:1.5rem;border-top:1px solid rgba(255,255,255,0.04);">
         <p style="color:var(--amber);font-size:0.8rem;font-weight:700;margin-bottom:0.5rem;">⚡ Pre-Order minggu ini terbatas</p>
         <h2 style="font-size:1.2rem;margin-bottom:0.3rem;">Hubungi Kami untuk Pre-Order</h2>
-        <p style="color:#aaa;font-size:0.8rem;margin-bottom:1rem;">DOC ELBA &amp; Kuntara • DP 50% • H+25 • Wilayah AE</p>
+        <p style="color:#aaa;font-size:0.8rem;margin-bottom:1rem;">DOC ELBA &amp; Kuntara • DP 50% • H+25 • Wilayah AE + Trenggalek &amp; Kartosuro</p>
         <a href="https://wa.me/6281232618781?text=Halo%20BAJO%20FARM%2C%20mau%20pre-order%20DOC." target="_blank" rel="noopener" class="btn btn-green" style="max-width:350px;width:100%;">📱 Pre-Order via WhatsApp</a>
     </div>
 
@@ -977,9 +1030,9 @@
             <div class="footer-col">
                 <h4>BAJO FARM</h4>
                 <p>Peternakan Ayam ELBA &amp; Kuntara</p>
-                <p>📍 Ponorogo, Jawa Timur</p>
+                <p>📍 Ngariboyo, Magetan</p>
                 <p>🕐 08:00 - 17:00 WIB</p>
-                <p style="color:#555;font-size:0.7rem;">🚚 Wilayah AE (Eks-Karesidenan Madiun)</p>
+                <p style="color:#555;font-size:0.7rem;">🚚 Wilayah AE + Trenggalek &amp; Kartosuro</p>
             </div>
             <div class="footer-col">
                 <h4>Kontak</h4>
@@ -995,7 +1048,7 @@
                 <p>Kuntara 1 Bulan: Rp35.000</p>
             </div>
         </div>
-        <div class="footer-bottom">© 2026 BAJO FARM • Pre-Order Terpercaya • DP 50% • H+25 • Wilayah AE</div>
+        <div class="footer-bottom">© 2026 BAJO FARM • Pre-Order Terpercaya • DP 50% • H+25 • Ngariboyo, Magetan</div>
     </footer>
 
     <script>
@@ -1027,10 +1080,10 @@
         };
 
         function hitung() {
-            const selish = parseInt(formJenis.options[formJenis.selectedIndex].dataset.selish) || 0;
+            const selisih = parseInt(formJenis.options[formJenis.selectedIndex].dataset.selisih) || 0;
             const usiaKey = formUsia.options[formUsia.selectedIndex].value;
             const hargaBase = hargaDasar[usiaKey] || 0;
-            const hargaSatuan = hargaBase + selish;
+            const hargaSatuan = hargaBase + selisih;
             const qty = parseInt(formJumlah.value) || 0;
 
             const total = hargaSatuan * qty;
@@ -1039,7 +1092,7 @@
             totalHarga.textContent = 'Rp ' + total.toLocaleString('id-ID');
             dpNominal.textContent = 'Rp ' + dp.toLocaleString('id-ID');
 
-            if (qty < 10 && qty > 0) {
+            if (qty < 20 && qty > 0) {
                 formError.style.display = 'block';
             } else {
                 formError.style.display = 'none';
@@ -1053,7 +1106,7 @@
 
         function kirimPesanan() {
             const qty = parseInt(formJumlah.value) || 0;
-            if (qty < 10) {
+            if (qty < 20) {
                 formError.style.display = 'block';
                 formJumlah.focus();
                 return;
